@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brown:      #6B3A1F;
+  --brown-dark: #4A2000;
+  --brown-light:#F5E6DA;
+  --cream:      #FDF6EE;
+}
+
+body {
+  background-color: var(--cream);
+  font-family: 'Georgia', serif;
+  color: var(--brown-dark);
+}
+
+.btn-primary {
+  background-color: var(--brown);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--brown-dark);
+}
